@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 # Hurdy-Gurdy
 
-Status: L2 V5 build-packet candidate
+Status: L3-candidate V5 packet (deepened: protocols, tolerances, assembly, FMEA)...
 
 This repository is a V5 L1 concept packet for a hurdy-gurdy: a keyed bowed
 string instrument where a rosined wheel acts as an endless bow, a crank drives

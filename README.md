@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 # Hurdy-Gurdy
 
-Status: L1 concept packet
+Status: L2 V5 build-packet candidate
 
 This repository is a V5 L1 concept packet for a hurdy-gurdy: a keyed bowed
 string instrument where a rosined wheel acts as an endless bow, a crank drives
@@ -9,15 +9,17 @@ that wheel, melody strings are stopped by tangent keys, drone strings sound
 continuously, and a trompette drone can excite a buzzing bridge for rhythmic
 accents.
 
-This packet is not a build-ready plan. It records the mechanism, subsystem
-interfaces, open questions, and first measurement gates. No CAD, DXF, G-code,
-string tuning table, string gauge schedule, wheel diameter, body outline, or
+This packet is not a build-ready plan. It now carries an L2 review scaffold:
+subsystem relationships, estimated part families, cut-list placeholders, open
+measurement gates, and provenance boundaries. No CAD, DXF, G-code, string
+tuning table, string gauge schedule, wheel diameter, body outline, or
 fabrication dimension in this repo is measured or released for construction.
 
 ## Packet Map
 
 - `design.md` - mechanism model, subsystem intent, and measurement gates.
 - `bom.csv` - estimated parts list with pending-measurement authority.
+- `cut-list.csv` - estimated blank and coupon families; no released sizes.
 - `decision-record.md` - design decisions, assumptions, and open questions.
 - `visual-output-register.csv` - V5 authority register for this concept packet.
 - `cad/mcp-session-log.md` - QMD and tool provenance log.
@@ -39,8 +41,7 @@ fabrication dimension in this repo is measured or released for construction.
 
 ## Readiness Boundary
 
-L1 means the repo captures intent and risks only. Promotion to L2 requires
-packet scaffolding with reviewed parameters, a measurement plan, and clear
-fabrication authority. Promotion beyond L2 requires measured or reviewed
-geometry, validated string and wheel setup data, and prototype evidence.
-
+L2 means the repo is organized for review and prototype planning while all
+critical geometry remains pending measurement. Promotion beyond L2 requires
+measured or reviewed geometry, validated string and wheel setup data, and
+prototype evidence.

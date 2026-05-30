@@ -119,8 +119,70 @@ These names are placeholders for future reviewed data. They are not values.
 - Service access: confirm wheel, string wrapping, tangents, and bridges can be
   adjusted without disassembling the whole instrument.
 
-## L1 Boundary
+## L2 Engineering And Acoustic Reasoning
 
-This file is a concept and engineering-risk map. It does not provide a
-fabrication drawing, tuning plan, acoustic model, or measured string schedule.
+The acoustic behavior starts at the wheel/string interface. The wheel must
+deliver a repeatable stick-slip cycle across melody, drone, and trompette
+strings, while the soundboard and bridges convert that friction into useful
+motion. For L2 review, the wheel is treated as a controlled surface rather than
+as a decorative round part: future work must define truing method, edge
+material, rosin behavior, cotton wrapping, and contact-pressure adjustment as
+separate parameters.
 
+The tangent keyboard is a pitch-selection mechanism, but no pitch layout is
+released here. The L2 model only asserts relationships: key travel must move a
+tangent into a repeatable string contact point; tangent lockup must survive
+setup changes; return force must clear the string without bouncing; and keybox
+geometry must stay stable relative to the melody-string path. Tolerances are
+questions to measure, not numbers to invent.
+
+The drone and trompette voices are separate review branches. Drones require
+continuous, stable speech and a muting plan. The trompette requires an
+adjustable buzzing bridge whose response changes under crank impulse. The
+design should therefore separate normal drone testing from trompette testing so
+a successful drone setup is not confused with a successful buzzing-bridge
+setup.
+
+## Material Reasoning
+
+Candidate material choices remain pending measurement, but the subsystem
+requirements are clearer:
+
+- Wheel material must hold a true edge, accept rosin, resist dust loading, and
+  be serviceable after wear.
+- Keybox and key materials must favor dimensional stability and repairable
+  bearing surfaces over decorative complexity.
+- Tangent material must be smooth enough not to damage strings while holding a
+  repeatable contact shape.
+- Bridge and soundboard materials must be selected together because wheel
+  friction, drone coupling, and trompette buzz all load the same acoustic
+  structure.
+- Cotton or equivalent string wrapping is treated as a consumable setup
+  material with its own test log.
+
+## Failure Modes To Review
+
+- Wheel runout causes uneven speech or false trompette chatter.
+- Rosin dust contaminates bearings, keys, or tangent returns.
+- Tangents creep, rotate, or fail to return clear of the melody strings.
+- Drone strings overdrive the soundboard or mask melody response.
+- Trompette bridge buzz is either absent, continuous, or too sensitive to crank
+  motion.
+- Crank backlash turns rhythmic accents into wheel wobble.
+- Service access requires removing too many coupled setup parts.
+
+## Tolerances As Questions
+
+- How much wheel runout is audible on wrapped strings?
+- How much key side play can the tangent tolerate before pitch contact becomes
+  unstable?
+- How much crank backlash is acceptable before trompette control suffers?
+- How repeatable must string wrapping density be for a useful setup log?
+- What inspection access is needed to adjust wheel, bridges, tangents, and
+  wrapping without resetting the whole instrument?
+
+## L2 Boundary
+
+This file is an L2 engineering-risk map and prototype-planning scaffold. It
+does not provide a fabrication drawing, tuning plan, acoustic model, measured
+wheel geometry, or measured string schedule.

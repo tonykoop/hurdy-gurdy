@@ -1,0 +1,15 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+# MCP Session Log
+
+No MCP, CAD, rendering, image-generation, or creative-tool session was run for
+this L1 packet. No geometry was generated. No dimensions, tuning numbers, DXF
+coordinates, G-code, or fabrication outputs are claimed.
+
+## QMD Step 0
+
+| session_id | tool | input_authority | outputs | role | authority_result | review_status | notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-05-30-qmd-query | qmd CLI | `qmd query "hurdy gurdy wheel bow drone melody trompette buzzing bridge keys tangents"` | none | context_retrieval | concept_only | attempted | Query began, searched and reranked chunks, then Bun/node-llama-cpp crashed with segmentation faults before returning usable context. |
+| 2026-05-30-qmd-search | qmd CLI | `qmd search "hurdy-gurdy" -c instrument-builds` | none | context_retrieval | concept_only | self_checked | Command completed with `No results found.` |
+| 2026-05-30-local-authoring | Codex local edit | Real hurdy-gurdy mechanism knowledge plus the failed/no-result QMD Step 0 | `README.md`; `design.md`; `bom.csv`; `decision-record.md`; `visual-output-register.csv`; `cad/mcp-session-log.md` | concept_packet_authoring | concept_only | self_checked | Authored an L1 concept packet only. All fabrication-relevant claims remain pending measurement. |
+

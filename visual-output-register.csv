@@ -6,3 +6,5 @@ cut-list,cut-list.csv,design_table,concept,pending_measurement,design.md,none,fa
 decision-record,decision-record.md,measurement_template,story,concept_only,design.md,none,false,"Captures decisions, alternatives, and open measurement questions for future review."
 mcp-session-log,cad/mcp-session-log.md,measurement_template,build_log,concept_only,,none,false,"Records Step 0 provenance and absence of MCP/CAD authoring."
 future-cad,cad/,cad,concept,concept_only,design.md,none,false,"Reserved for future CAD after measured or reviewed parameters exist; no CAD geometry is present."
+hurdy-gurdy-starter-wl,hurdy-gurdy-starter.wl,source_code,reference,reference_only,wolfram/hurdy-gurdy-wolfram-model.wl,none,false,"Thin Wolfram entry point only; pending measurement, not fabrication authority."
+hurdy-gurdy-wolfram-model,wolfram/hurdy-gurdy-wolfram-model.wl,source_code,reference,reference_only,docs/parametric-design.md,none,false,"Parametric symbolic Wolfram model with estimate placeholders only; pending measurement, not fabrication authority."

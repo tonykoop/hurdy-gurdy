@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 # Hurdy-Gurdy
 
-Status: L3-candidate V5 packet (deepened: protocols, tolerances, assembly, FMEA)...
+**Status:** L2 V5 build-packet candidate
 
 This repository is a V5 L1 concept packet for a hurdy-gurdy: a keyed bowed
 string instrument where a rosined wheel acts as an endless bow, a crank drives
@@ -23,6 +23,13 @@ fabrication dimension in this repo is measured or released for construction.
 - `decision-record.md` - design decisions, assumptions, and open questions.
 - `visual-output-register.csv` - V5 authority register for this concept packet.
 - `cad/mcp-session-log.md` - QMD and tool provenance log.
+- `sourcing.csv`, `validation.csv`, `risks.md`, `drawing-brief.md` - baseline
+  shop-packet scaffolds (spec-first, non-dimensional, `pending_measurement`).
+- `cad/hurdy-gurdy.scad` - parametric structural-envelope scaffold (symbolic
+  relationships as formulas, render-only placeholder values); authority
+  `pending_measurement`, not fabrication authority.
+- `evolution/` - evolution-pipeline Stage 0 intake: master manifest,
+  design-intent, and revision register (Gate A not yet run).
 
 ## Core Mechanisms
 
@@ -40,6 +47,11 @@ fabrication dimension in this repo is measured or released for construction.
   work as one mechanical-acoustic system rather than isolated parts.
 
 ## Readiness Boundary
+
+Deepened toward L3 (protocols, tolerances, assembly, FMEA in `docs/`) but not
+promoted: L3 requires fabrication-authority CAD/DXF and validator evidence, and
+this packet is deliberately non-dimensional, so it stays **L2 V5 build-packet
+candidate**.
 
 L2 means the repo is organized for review and prototype planning while all
 critical geometry remains pending measurement. Promotion beyond L2 requires

@@ -1,0 +1,11 @@
+<!-- measurement gates; acceptance bases qualitative until a rubric + measured targets exist; pending_measurement -->
+gate_id,subsystem,measurement,acceptance_basis,authority,status,notes
+VAL-001,wheel-bow,wheel truth (roundness/flatness/wobble),runs true within measured spin check,pending_measurement,gate_open,"Separate wheel truing from string setup; docs/parametric-design.md axle-to-wheel-plane."
+VAL-002,wheel-bow,axle backlash + reinstall repeatability,low backlash; wheel plane W_p repeatable,pending_measurement,gate_open,"A_x governs W_p through hub/bearing stack."
+VAL-003,wheel-bow,crank throw vs service envelope,C_throw stays inside E_service, no hand/cover strike,pending_measurement,gate_open,"Ergonomic + clearance review."
+VAL-004,stringing,string contact + rosin/wrapping setup,stable bowed contact across voices,pending_measurement,gate_open,"Contact pressure, rosin, wrapping density interact."
+VAL-005,keyboard,tangent position + return action,repeatable stop point; no neighbor rub,pending_measurement,gate_open,"K_ref positions T_pos[i] relative to S_m[i]."
+VAL-006,bridges,bridge/string/wheel contact pressure,controlled pressure without hidden setup,pending_measurement,gate_open,"Br_m/Br_d/Br_t solved with W_p + string paths."
+VAL-007,bridges,trompette (chien) buzz controllability,repeatable buzz on crank impulse,pending_measurement,gate_open,"trompette_setup = f(S_t, Br_t, crank_impulse, buzz_state)."
+VAL-008,body,tailpiece/pegbox load path,string loads carried by body references,pending_measurement,gate_open,"Structural review after string plan."
+VAL-009,service,service access to wheel/keybox/bridges/cover,maintenance possible after assembly,pending_measurement,gate_open,"Dry-fit service rehearsal (E_service)."

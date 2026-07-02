@@ -1,0 +1,10 @@
+<!-- spec-first sourcing; no released dimensions, no verified prices; pending_measurement -->
+item_id,subsystem,spec_basis,candidate_source_class,authority,status,notes
+SRC-BODY,body,soundbox and soundboard stock,tonewood/hardwood supplier,pending_measurement,spec_pending,"Shape, bracing, thickness pending review; no dimensions released."
+SRC-WHEEL,wheel-bow,wheel blank + edge/rosin surface material,turned-wood/luthier supply,pending_measurement,spec_pending,"Diameter W_d, edge width W_t, truing method pending measurement."
+SRC-AXLE,wheel-bow,axle, bearing/bushing set,hardware/bearing supplier,pending_measurement,spec_pending,"Backlash, stiffness, dust protection unresolved."
+SRC-CRANK,wheel-bow,crank + handle stock,hardware/shop stock,pending_measurement,spec_pending,"Throw C_throw pending ergonomic testing."
+SRC-STRINGS,stringing,melody/drone/trompette strings + cotton wrap,string supplier,pending_measurement,spec_pending,"No tuning, gauge, material, or count specified."
+SRC-KEYBOX,keyboard,keybox housing + tangent/key stock,luthier supply,pending_measurement,spec_pending,"Reference plane K_ref, tangent stock pending."
+SRC-BRIDGES,bridges,melody/drone/trompette (chien) bridge stock,luthier supply,pending_measurement,spec_pending,"Bridge references solved with wheel plane; pending test."
+SRC-COVER,wheel-bow,wheel cover stock,shop stock,pending_measurement,spec_pending,"Cover envelope = f(W_d, W_t, service access)."
